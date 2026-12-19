@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/routerFragment">
+
+    <fragment
+        android:id="@+id/routerFragment"
+        android:name="com.example.mycinemapetproject.ui.router.RouterFragment"
+        android:label="fragment_router"
+        tools:layout="@layout/fragment_router">
+        <action
+            android:id="@+id/action_routerFragment_to_onboardingFragment"
+            app:destination="@+id/onboardingFragment"
+            app:popUpTo="@id/routerFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_routerFragment_to_homepageFragment"
+            app:destination="@id/homepageFragment"
+            app:popUpTo="@id/routerFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/onboardingFragment"
+        android:name="com.example.mycinemapetproject.ui.onboarding.OnboardingFragment"
+        android:label="fragment_onboarding"
+        tools:layout="@layout/fragment_onboarding">
+        <action
+            android:id="@+id/action_onboardingFragment_to_loadingFragment"
+            app:destination="@id/loadingFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popUpTo="@id/onboardingFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/loadingFragment"
+        android:name="com.example.mycinemapetproject.ui.loading.LoadingFragment"
+        android:label="fragment_loading"
+        tools:layout="@layout/fragment_loading">
+        <action
+            android:id="@+id/action_loadingFragment_to_homepageFragment"
+            app:destination="@id/homepageFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popUpTo="@id/loadingFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/homepageFragment"
+        android:name="com.example.mycinemapetproject.ui.home.HomeFragment"
+        android:label="fragment_homepage"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homepageFragment_to_moviesListFragment"
+            app:destination="@id/moviesListFragment" />
+        <action
+            android:id="@+id/action_homepageFragment_to_DetailsFragment"
+            app:destination="@id/detailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detailsFragment"
+        android:name="com.example.mycinemapetproject.ui.details.DetailsFragment"
+        android:label="fragment_details"
+        tools:layout="@layout/fragment_details">
+        <argument
+            android:name="id"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.mycinemapetproject.ui.profile.ProfileFragment"
+        android:label="fragment_profile"
+        tools:layout="@layout/fragment_profile">
+
+        <action
+            android:id="@+id/action_profileFragment_to_collectionMoviesFragment"
+            app:destination="@id/collectionMoviesFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/collectionMoviesFragment"
+        android:name="com.example.mycinemapetproject.ui.profile.CollectionMoviesFragment"
+        android:label="fragment_collection_movies"
+        tools:layout="@layout/fragment_movies_list">
+        <argument android:name="collectionId" app:argType="long" />
+        <argument android:name="collectionName" app:argType="string" />
+        <argument android:name="isHistory" android:defaultValue="false" app:argType="boolean" />
+        <argument android:name="hideWatchedOverlay" android:defaultValue="false" app:argType="boolean" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/moviesListFragment"
+        android:name="com.example.mycinemapetproject.ui.movielist.MoviesListFragment"
+        android:label="fragment_movies_list"
+        tools:layout="@layout/fragment_movies_list">
+        <argument
+            android:name="categoryType"
+            app:argType="string" />
+        <argument
+            android:name="title"
+            app:argType="string" />
+        <argument
+            android:name="genreId"
+            android:defaultValue="-1"
+            app:argType="integer" />
+        <argument
+            android:name="countryId"
+            android:defaultValue="-1"
+            app:argType="integer" />
+
+        <argument
+            android:name="staffId"
+            android:defaultValue="-1"
+            app:argType="integer" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/staffDetailsFragment"
+        android:name="com.example.mycinemapetproject.ui.staffdetails.StaffDetailsFragment"
+        android:label="fragment_staff_details"
+        tools:layout="@layout/fragment_staff_details">
+        <argument
+            android:name="staffId"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/filmographyFragment"
+        android:name="com.example.mycinemapetproject.ui.filmography.FilmographyFragment"
+        android:label="fragment_filmography"
+        tools:layout="@layout/fragment_filmography">
+        <argument
+            android:name="staffId"
+            app:argType="integer" />
+        <argument
+            android:name="staffName"
+            android:defaultValue=""
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/galleryFragment"
+        android:name="com.example.mycinemapetproject.ui.gallery.GalleryFragment"
+        android:label="fragment_gallery"
+        tools:layout="@layout/fragment_gallery">
+        <argument android:name="filmId" app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/imageViewerFragment"
+        android:name="com.example.mycinemapetproject.ui.gallery.ImageViewerFragment"
+        android:label="fragment_image_viewer"
+        tools:layout="@layout/fragment_image_viewer">
+        <argument android:name="urls" app:argType="string[]" />
+        <argument android:name="startIndex" app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/staffListFragment"
+        android:name="com.example.mycinemapetproject.ui.stafflist.StaffListFragment"
+        android:label="fragment_staff_list"
+        tools:layout="@layout/fragment_staff_list">
+        <argument android:name="filmId" app:argType="integer" />
+        <argument android:name="filmTitle" android:defaultValue="" app:argType="string" />
+        <argument android:name="type" android:defaultValue="ACTORS" app:argType="string" />
+        <argument android:name="isSeries" android:defaultValue="false" app:argType="boolean" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/seasonsFragment"
+        android:name="com.example.mycinemapetproject.ui.seasons.SeasonsFragment"
+        android:label="fragment_seasons"
+        tools:layout="@layout/fragment_seasons">
+        <argument android:name="filmId" app:argType="integer" />
+        <argument android:name="seriesTitle" android:defaultValue="" app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="com.example.mycinemapetproject.ui.search.SearchFragment"
+        android:label="fragment_search"
+        tools:layout="@layout/fragment_search">
+        <action
+            android:id="@+id/action_searchFragment_to_searchSettingsFragment"
+            app:destination="@id/searchSettingsFragment"
+            app:enterAnim="@anim/fade_in"
+            app:exitAnim="@anim/fade_out"
+            app:popEnterAnim="@anim/fade_in"
+            app:popExitAnim="@anim/fade_out" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/searchSettingsFragment"
+        android:name="com.example.mycinemapetproject.ui.search.SearchSettingsFragment"
+        android:label="fragment_search_settings"
+        tools:layout="@layout/fragment_search_settings">
+        <action
+            android:id="@+id/action_searchSettingsFragment_to_countrySelectionFragment"
+            app:destination="@id/countrySelectionFragment"
+            app:enterAnim="@anim/fade_in"
+            app:exitAnim="@anim/fade_out"
+            app:popEnterAnim="@anim/fade_in"
+            app:popExitAnim="@anim/fade_out" />
+        <action
+            android:id="@+id/action_searchSettingsFragment_to_genreSelectionFragment"
+            app:destination="@id/genreSelectionFragment"
+            app:enterAnim="@anim/fade_in"
+            app:exitAnim="@anim/fade_out"
+            app:popEnterAnim="@anim/fade_in"
+            app:popExitAnim="@anim/fade_out" />
+        <action
+            android:id="@+id/action_searchSettingsFragment_to_yearSelectionFragment"
+            app:destination="@id/yearSelectionFragment"
+            app:enterAnim="@anim/fade_in"
+            app:exitAnim="@anim/fade_out"
+            app:popEnterAnim="@anim/fade_in"
+            app:popExitAnim="@anim/fade_out" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/countrySelectionFragment"
+        android:name="com.example.mycinemapetproject.ui.search.CountrySelectionFragment"
+        tools:layout="@layout/fragment_selection" />
+
+    <fragment
+        android:id="@+id/genreSelectionFragment"
+        android:name="com.example.mycinemapetproject.ui.search.GenreSelectionFragment"
+        tools:layout="@layout/fragment_selection" />
+
+    <fragment
+        android:id="@+id/yearSelectionFragment"
+        android:name="com.example.mycinemapetproject.ui.search.YearSelectionFragment"
+        tools:layout="@layout/fragment_year_selection" />
+
+</navigation>

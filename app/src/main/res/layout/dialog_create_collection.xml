@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/spacing_xl"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="@dimen/main_corner_radius"
+    app:cardElevation="8dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/spacing_xl"
+        android:background="@color/white">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/btn_close"
+            android:layout_width="@dimen/btn_close_width"
+            android:layout_height="@dimen/btn_close_height"
+            android:src="@drawable/ic_close"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/et_collection_name"
+            style="@style/TextAppearance.CoolCinema.Dialog"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xs"
+            android:background="@null"
+            android:hint="@string/create_collection_text"
+            android:inputType="textMultiLine"
+            android:maxLength="20"
+            android:maxLines="3"
+            android:textColor="@color/main_black"
+            app:layout_constraintTop_toTopOf="@id/btn_close"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/btn_close" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/char_counter"
+            style="@style/TextAppearance.CoolCinema.Dialog"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xs"
+            android:layout_marginEnd="@dimen/spacing_s"
+            android:text="@string/collection_name_length_default"
+            app:layout_constraintTop_toBottomOf="@id/et_collection_name"
+            app:layout_constraintEnd_toEndOf="@id/et_collection_name" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_done"
+            style="@style/Widget.CoolCinema.Button.Main"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xs"
+            android:text="@string/button_done_text"
+            android:textAllCaps="false"
+            android:paddingHorizontal="@dimen/spacing_xl"
+            app:cornerRadius="@dimen/main_corner_radius"
+            app:layout_constraintTop_toBottomOf="@id/char_counter"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

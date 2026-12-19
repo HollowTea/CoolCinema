@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:paddingVertical="@dimen/spacing_s">
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/movie_poster"
+        android:layout_width="@dimen/medium_poster_width"
+        android:layout_height="@dimen/medium_poster_height"
+        android:scaleType="centerCrop"
+        tools:src="@drawable/ic_poster_placeholder"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:shapeAppearanceOverlay="@style/ShapeAppearance.CoolCinema.Image" />
+
+    <FrameLayout
+        android:id="@+id/watched_overlay"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintTop_toTopOf="@id/movie_poster"
+        app:layout_constraintBottom_toBottomOf="@id/movie_poster"
+        app:layout_constraintStart_toStartOf="@id/movie_poster"
+        app:layout_constraintEnd_toEndOf="@id/movie_poster">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_watched_gradient" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/watched_icon"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="bottom|end"
+            android:layout_margin="@dimen/spacing_s"
+            android:src="@drawable/ic_watched"
+            app:tint="@color/white"
+            android:contentDescription="@null" />
+    </FrameLayout>
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/movie_rating"
+        android:layout_width="@dimen/rating_width"
+        android:layout_height="@dimen/rating_height"
+        android:layout_margin="@dimen/spacing_xs"
+        android:background="@drawable/bg_rating_and_count"
+        android:gravity="center"
+        android:textAppearance="@style/TextAppearance.CoolCinema.Rating"
+        app:layout_constraintTop_toTopOf="@id/movie_poster"
+        app:layout_constraintStart_toStartOf="@id/movie_poster"
+        tools:text="8.5" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginStart="@dimen/spacing_m"
+        android:gravity="center_vertical"
+        app:layout_constraintTop_toTopOf="@id/movie_poster"
+        app:layout_constraintBottom_toBottomOf="@id/movie_poster"
+        app:layout_constraintStart_toEndOf="@id/movie_poster"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/movie_name"
+            style="@style/TextAppearance.CoolCinema.Search.Item.Title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="2"
+            tools:text="Топи" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/movie_year_genre"
+            style="@style/TextAppearance.CoolCinema.Search.Item.Description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xxs"
+            android:ellipsize="end"
+            android:maxLines="1"
+            tools:text="2021, триллер" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

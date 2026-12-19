@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="main_black">#272727</color>
+    <color name="gray_for_skip_button">#B5B5C9</color>
+    <color name="main_gray">#838390</color>
+    <color name="dot_gray">#D9D9D9</color>
+    <color name="main_blue">#3D3BFF</color>
+    <color name="gray_for_poster_items">#B5B5C9</color>
+
+    <color name="chip_count_color_unchecked">@color/main_gray</color>
+    <color name="chip_count_color_checked">#B3FFFFFF</color>
+    <color name="gray_for_separator_view">#E1E1E9</color>
+    <color name="end_color_gradient">#003D3BFF</color>
+</resources>

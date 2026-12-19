@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:paddingHorizontal="@dimen/spacing_xl"
+    android:layout_marginTop="@dimen/spacing_xl">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <com.google.android.material.textview.MaterialTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/seasons_and_episodes"
+            android:textAppearance="@style/TextAppearance.CoolCinema.Title.Large" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/seasons_info"
+            style="@style/TextAppearance.CoolCinema.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xxs" />
+    </LinearLayout>
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_width="@dimen/forward_button_size"
+        android:layout_height="@dimen/forward_button_size"
+        android:src="@drawable/ic_forward"
+        android:importantForAccessibility="no"
+        tools:ignore="ContentDescription" />
+
+</LinearLayout>

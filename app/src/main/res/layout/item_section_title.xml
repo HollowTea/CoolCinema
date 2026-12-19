@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="@dimen/spacing_xl"
+    android:paddingVertical="@dimen/spacing_xl">
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/title"
+        style="@style/TextAppearance.CoolCinema.Title.Large"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:maxLines="1"
+        tools:text="@string/actors_title" />
+
+    <LinearLayout
+        android:id="@+id/counter_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/spacing_m"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:baselineAligned="false"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/spacing_xs"
+        android:paddingVertical="@dimen/spacing_xs"
+        android:visibility="gone"
+        tools:visibility="visible">
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/total_text"
+            style="@style/TextAppearance.CoolCinema.Button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/spacing_xs"
+            android:clickable="false"
+            android:focusable="false"
+            android:importantForAccessibility="no"
+            android:includeFontPadding="false"
+            android:maxLines="1" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/forward_icon"
+            android:layout_width="@dimen/forward_button_size"
+            android:layout_height="@dimen/forward_button_size"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="@dimen/spacing_xxs"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_forward"
+            tools:ignore="ContentDescription" />
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:paddingHorizontal="@dimen/spacing_xl"
+    android:paddingVertical="@dimen/spacing_s">
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/staff_photo"
+        android:layout_width="80dp"
+        android:layout_height="120dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ic_poster_placeholder"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:shapeAppearanceOverlay="@style/ShapeAppearance.CoolCinema.Image" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/staff_name"
+        style="@style/TextAppearance.CoolCinema.Title.Regular"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/spacing_m"
+        android:ellipsize="end"
+        android:maxLines="2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/staff_photo"
+        app:layout_constraintTop_toTopOf="@+id/staff_photo"
+        tools:text="Марк Руффало" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/staff_role"
+        style="@style/TextAppearance.CoolCinema.Caption"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/spacing_m"
+        android:layout_marginTop="@dimen/spacing_xs"
+        android:ellipsize="end"
+        android:maxLines="2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/staff_photo"
+        app:layout_constraintTop_toBottomOf="@+id/staff_name"
+        tools:text="Халк" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

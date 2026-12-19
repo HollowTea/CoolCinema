@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Базовый -->
+
+    <style name="TextAppearance.CoolCinema" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/main_black</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- Заголовки -->
+
+    <!-- 22sp bold - заголовки секций на деталях -->
+    <style name="TextAppearance.CoolCinema.Title.Large" parent="TextAppearance.CoolCinema">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- 16sp bold - заголовки в toolbar -->
+    <style name="TextAppearance.CoolCinema.Title" parent="TextAppearance.CoolCinema">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- 16sp regular - обычные заголовки -->
+    <style name="TextAppearance.CoolCinema.Title.Regular" parent="TextAppearance.CoolCinema">
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- 18sp regular - заголовок серии и тд -->
+    <style name="TextAppearance.CoolCinema.Title.Subtitle" parent="TextAppearance.CoolCinema">
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <!-- 24sp medium - CoolCinema на сплеше -->
+    <style name="TextAppearance.CoolCinema.AppName" parent="TextAppearance.CoolCinema">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+
+    <!-- Основной текст -->
+
+    <!-- 18sp regular - основной крупный текст -->
+    <style name="TextAppearance.CoolCinema.Main" parent="TextAppearance.CoolCinema">
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <!-- 18sp medium - Ничего не найдено -->
+    <style name="TextAppearance.CoolCinema.Main.Medium" parent="TextAppearance.CoolCinema">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <!-- 16sp gray - значения в настройках поиска -->
+    <style name="TextAppearance.CoolCinema.Main.Values" parent="TextAppearance.CoolCinema">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/main_gray</item>
+    </style>
+
+    <!-- 14sp gray - описания, второстепенный текст -->
+    <style name="TextAppearance.CoolCinema.Caption" parent="TextAppearance.CoolCinema">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/main_gray</item>
+    </style>
+
+    <!-- 16sp gray - описание с увеличенным кеглем -->
+    <style name="TextAppearance.CoolCinema.Caption.Large" parent="TextAppearance.CoolCinema">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/main_gray</item>
+    </style>
+
+    <!--  Описание фильма -->
+
+    <style name="TextAppearance.CoolCinema.Description" parent="TextAppearance.CoolCinema">
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="TextAppearance.CoolCinema.Description.Short" parent="TextAppearance.CoolCinema">
+        <item name="android:textSize">18sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Дополнительные -->
+
+    <!-- 16sp medium blue - кнопки-ссылки («Все», «Очистить историю») -->
+    <style name="TextAppearance.CoolCinema.Button" parent="TextAppearance.CoolCinema">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/main_blue</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+    </style>
+
+    <!-- 18sp medium - текст в Chip -->
+    <style name="TextAppearance.CoolCinema.Chip" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textSize">18sp</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <!-- 14sp medium white - рейтинг на постере -->
+    <style name="TextAppearance.CoolCinema.Rating" parent="TextAppearance.CoolCinema">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <!-- 14sp medium серый - текст на постере (поверх градиента) -->
+    <style name="TextAppearance.CoolCinema.Light" parent="TextAppearance.CoolCinema">
+        <item name="android:textColor">@color/gray_for_poster_items</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <!-- 18sp semibold bold - имя актера на странице актера -->
+    <style name="TextAppearance.CoolCinema.StaffName" parent="TextAppearance.CoolCinema">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- 18sp medium blue bold - заголовок периода (1950-2026) -->
+    <style name="TextAppearance.CoolCinema.Years" parent="TextAppearance.CoolCinema">
+        <item name="android:textColor">@color/main_blue</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- 16sp gray - текст в диалоге создания коллекции -->
+    <style name="TextAppearance.CoolCinema.Dialog" parent="TextAppearance.CoolCinema">
+        <item name="android:textColor">@color/main_gray</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- Профиль -->
+
+    <style name="TextAppearance.CoolCinema.CollectionName" parent="TextAppearance.CoolCinema">
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="TextAppearance.CoolCinema.CollectionCount" parent="TextAppearance.CoolCinema">
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <!-- Поиск -->
+
+    <!-- 16sp semibold bold - название в результате поиска -->
+    <style name="TextAppearance.CoolCinema.Search.Item.Title" parent="TextAppearance.CoolCinema">
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- 14sp gray - год + жанр в результате поиска -->
+    <style name="TextAppearance.CoolCinema.Search.Item.Description" parent="TextAppearance.CoolCinema">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/main_gray</item>
+    </style>
+
+    <!-- 14sp medium - поле ввода поиска -->
+    <style name="TextAppearance.CoolCinema.Search.Input" parent="TextAppearance.CoolCinema">
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textColorHint">@color/main_gray</item>
+    </style>
+
+    <!-- 14sp gray - заголовок секции настроек поиска -->
+    <style name="TextAppearance.CoolCinema.Search.Settings.Section" parent="TextAppearance.CoolCinema">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/main_gray</item>
+    </style>
+
+    <!-- 16sp medium - опция в настройках поиска (Все/Фильмы/Сериалы) -->
+    <style name="TextAppearance.CoolCinema.Search.Settings.Option" parent="TextAppearance.CoolCinema">
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <style name="Widget.CoolCinema.Button.Main" parent="Widget.Material3.Button">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="backgroundTint">@color/main_blue</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="Widget.CoolCinema.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="colorSurface">@android:color/transparent</item>
+        <item name="colorSecondaryContainer">@color/main_blue</item>
+        <item name="colorOutline">@color/main_black</item>
+    </style>
+
+    <!-- Скругление всех постеров и карточек -->
+    <style name="ShapeAppearance.CoolCinema.Image" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">10dp</item>
+    </style>
+
+    <style name="ThemeOverlay.CoolCinema.Chip" parent="">
+        <item name="checkedIconVisible">false</item>
+        <item name="chipIconVisible">false</item>
+    </style>
+
+</resources>

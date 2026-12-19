@@ -1,0 +1,213 @@
+<resources>
+    <string name="app_name">CoolCinema</string>
+    <string name="onboarding_first_tittle">Узнавай \nо премьерах</string>
+    <string name="onboarding_second_tittle">Создавай \nколлекции</string>
+    <string name="onboarding_third_tittle">Делись \nс друзьями</string>
+    <string name="skip_text">Пропустить</string>
+    <string name="start_button_title">Начать</string>
+
+    <string name="top_250_title_homepage">Топ-250</string>
+    <string name="premieres_title_homepage">Премьеры</string>
+    <string name="popular_films_title_homepage">Популярное</string>
+    <string name="popular_series_title_homepage">Сериалы</string>
+    <string name="text_button_all_homepage">Все</string>
+    <string name="end_button_all_homepage">Показать все</string>
+
+    <string name="category_movie_list_title">Категория</string>
+    <string name="staff_without_name">Без имени</string>
+
+    <string name="seasons_and_episodes">Сезоны и серии</string>
+    <plurals name="seasons_count">
+        <item quantity="one">%d сезон</item>
+        <item quantity="few">%d сезона</item>
+        <item quantity="many">%d сезонов</item>
+        <item quantity="other">%d сезона</item>
+    </plurals>
+
+    <plurals name="episodes_count">
+        <item quantity="one">%d серия</item>
+        <item quantity="few">%d серии</item>
+        <item quantity="many">%d серий</item>
+        <item quantity="other">%d серии</item>
+    </plurals>
+
+    <plurals name="filmography_count">
+        <item quantity="one">%d фильм</item>
+        <item quantity="few">%d фильма</item>
+        <item quantity="many">%d фильмов</item>
+        <item quantity="other">%d фильма</item>
+    </plurals>
+
+    <string name="rating_not_available">-</string>
+
+    <string name="genre_thriller">Триллеры</string>
+    <string name="genre_drama">Драмы</string>
+    <string name="genre_crime">Криминал</string>
+    <string name="genre_melodrama">Мелодрамы</string>
+    <string name="genre_detective">Детективы</string>
+    <string name="genre_sci_fi">Фантастика</string>
+    <string name="genre_adventure">Приключения</string>
+    <string name="genre_action">Боевики</string>
+    <string name="genre_fantasy">Фэнтези</string>
+    <string name="genre_comedy">Комедии</string>
+    <string name="genre_horror">Ужасы</string>
+    <string name="genre_cartoon">Мультфильмы</string>
+    <string name="genre_anime">Аниме</string>
+
+    <string name="country_usa">США</string>
+    <string name="country_russia">России</string>
+    <string name="country_china">Китая</string>
+    <string name="country_uk">Великобритании</string>
+    <string name="country_france">Франции</string>
+    <string name="country_japan">Японии</string>
+    <string name="country_south_korea">Южной Кореи</string>
+    <string name="country_germany">Германии</string>
+    <string name="country_italy">Италии</string>
+    <string name="country_spain">Испании</string>
+    <string name="country_india">Индии</string>
+    <string name="country_canada">Канады</string>
+    <string name="country_australia">Австралии</string>
+    <string name="country_brazil">Бразилии</string>
+    <string name="country_mexico">Мексики</string>
+    <string name="country_argentina">Аргентины</string>
+    <string name="country_turkey">Турции</string>
+    <string name="country_poland">Польши</string>
+    <string name="country_sweden">Швеции</string>
+    <string name="country_norway">Норвегии</string>
+    <string name="country_denmark">Дании</string>
+    <string name="country_netherlands">Нидерландов</string>
+    <string name="country_belgium">Бельгии</string>
+    <string name="country_switzerland">Швейцарии</string>
+    <string name="country_austria">Австрии</string>
+
+    <string name="homepage_nav_menu_text">Главная</string>
+    <string name="search_nav_menu_text">Поиск</string>
+    <string name="profile_nav_menu_text">Профиль</string>
+
+    <string name="section_actors">В фильме снимались</string>
+    <string name="section_crew">Над фильмом работали</string>
+    <string name="section_gallery">Галерея</string>
+    <string name="section_similar">Похожие фильмы</string>
+    <string name="section_crew_series">Над сериалом работали</string>
+    <string name="section_actors_series">В сериале снимались</string>
+
+    <string name="actors_title">В фильме снимались</string>
+    <string name="staff_details_best_title">Лучшее</string>
+    <string name="staff_details_filmography_title">Фильмография</string>
+    <string name="staff_details_all_text">Все</string>
+    <string name="staff_details_to_list_text">К списку</string>
+
+    <string name="filmography_title">Фильмография</string>
+    <string name="filmography_empty">Нет данных о фильмографии</string>
+
+    <string name="profession_actor">Актер</string>
+    <string name="profession_actress">Актриса</string>
+    <string name="profession_art_director">Художник</string>
+    <string name="profession_casting_director">Режиссер по кастингу</string>
+    <string name="profession_ceo">Генеральный директор</string>
+    <string name="profession_composer">Композитор</string>
+    <string name="profession_costume_designer">Художник по костюмам</string>
+    <string name="profession_design">Художник</string>
+    <string name="profession_director">Режиссер</string>
+    <string name="profession_director_of_photography">Оператор</string>
+    <string name="profession_editor">Монтажер</string>
+    <string name="profession_hairdresser">Парикмахер</string>
+    <string name="profession_makeup_artist">Художник по гриму</string>
+    <string name="profession_music_editor">Музыкальный редактор</string>
+    <string name="profession_operator">Оператор</string>
+    <string name="profession_producer">Продюсер</string>
+    <string name="profession_production_designer">Художник-постановщик</string>
+    <string name="profession_screenwriter">Сценарист</string>
+    <string name="profession_sound_director">Звукорежиссер</string>
+    <string name="profession_translator">Переводчик</string>
+    <string name="profession_voice_director">Режиссер озвучивания</string>
+    <string name="profession_writer">Сценарист</string>
+    <string name="profession_himself">Играет самого себя</string>
+    <string name="profession_herself">Играет саму себя</string>
+    <string name="profession_voice">Актер озвучивания</string>
+    <string name="profession_cameo">Камео и хроника</string>
+
+
+    <string name="gallery_title">Галерея</string>
+    <string name="gallery_empty">Нет изображений</string>
+    <string name="gallery_error">Не удалось загрузить изображения</string>
+    <string name="image_viewer_indicator">%1$d/%2$d</string>
+
+    <string name="image_type_still">Кадры из фильма</string>
+    <string name="image_type_shooting">Со съёмок</string>
+    <string name="image_type_screenshot">Скриншоты</string>
+    <string name="image_type_poster">Постеры</string>
+    <string name="image_type_wallpaper">Обои</string>
+    <string name="image_type_promo">Промо</string>
+    <string name="image_type_concept">Концепт-арт</string>
+    <string name="image_type_fan_art">Фан-арт</string>
+    <string name="image_type_cover">Обложки</string>
+
+    <string name="staff_list_empty">Нет данных</string>
+    <string name="staff_list_error">Не удалось загрузить список</string>
+
+    <string name="season_label">Сезон</string>
+    <string name="seasons_empty">Нет данных о сезонах</string>
+    <string name="seasons_error">Не удалось загрузить сезоны</string>
+    <string name="episode_number_prefix">%d серия</string>
+    <string name="season_number_format">%d сезон</string>
+
+    <string name="search_hint">Фильмы, сериалы, мультфильмы</string>
+    <string name="search_empty">К сожалению, по вашему запросу ничего не найдено</string>
+    <string name="search_settings">Настройки поиска</string>
+    <string name="search_settings_show">Показывать</string>
+    <string name="search_type_all">Все</string>
+    <string name="search_type_film">Фильмы</string>
+    <string name="search_type_series">Сериалы</string>
+    <string name="search_settings_country">Страна</string>
+    <string name="search_settings_genre">Жанр</string>
+    <string name="search_settings_year">Год</string>
+    <string name="search_settings_rating">Рейтинг</string>
+    <string name="search_settings_sort">Сортировать</string>
+    <string name="search_filter_unwatched">Не просмотрен</string>
+    <string name="search_settings_apply">Применить</string>
+    <string name="search_any_country">Любая</string>
+    <string name="search_any_genre">Любой</string>
+    <string name="search_rating_any">любой</string>
+    <string name="search_sort_date">Дата</string>
+    <string name="search_sort_popularity">Популярность</string>
+    <string name="search_sort_rating">Рейтинг</string>
+    <string name="search_enter_country">Введите страну</string>
+    <string name="search_enter_genre">Введите жанр</string>
+    <string name="search_year_title">Период</string>
+    <string name="search_year_from">Искать в период с</string>
+    <string name="search_year_to">Искать в период до</string>
+    <string name="search_year_select">Выбрать</string>>
+    <string name="search_year_single">%1$d</string>
+    <string name="search_year_range">с %1$d до %2$d</string>
+    <string name="search_rating_range">%1$d - %2$d</string>
+    <string name="search_year_window">%1$d - %2$d</string>
+    <string name="max_rating_search_settings">10</string>
+    <string name="min_rating_search_settings">1</string>
+
+    <string name="collection_new_title">Новая коллекция</string>
+    <string name="collection_name_hint">Придумайте название</string>
+    <string name="btn_done">Готово</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="collection_add_to">Добавить в коллекцию</string>
+    <string name="collection_create_new">Создать свою коллекцию</string>
+
+    <string name="collection">Коллекция</string>
+    <string name="search_filter_watched">Просмотрен</string>
+    <string name="create_collection_text">Придумайте название\nдля вашей новой коллекции</string>
+    <string name="button_done_text">Готово</string>
+    <string name="collection_dialog_empty_string_error">Название не может быть пустым</string>
+    <string name="movie_without_title_text">Без названия</string>
+
+
+    <string name="end_button_clear_history">Очистить\nисторию</string>
+    <string name="end_button_clear_watched">Очистить\nпросмотренные</string>
+    <string name="profile_watched_title">Просмотрено</string>
+    <string name="profile_history_title">Вам было интересно</string>
+    <string name="collection_title_profile_text">Коллекции</string>
+    <string name="create_collection_profile_text">Создать свою коллекцию</string>
+    <string name="collection_name_length_default">0 / 20</string>
+
+    <string name="error_title">Ошибка!</string>
+    <string name="error_message">Во время обработки запроса\nпроизошла ошибка</string>
+</resources>
