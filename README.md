@@ -1,7 +1,7 @@
 # CoolCinema 📽️
 
 Android-приложение - каталог фильмов и сериалов с поиском, коллекциями, историей и отслеживанием просмотренного.  
-Данные — [Kinopoisk Unofficial API](https://kinopoiskapiunofficial.tech/).
+Данные - [Kinopoisk Unofficial API](https://kinopoiskapiunofficial.tech/).
 
 ## 📱 Скриншоты
 
@@ -15,7 +15,7 @@ Android-приложение - каталог фильмов и сериалов
 
 ## ✨ Функциональность
 
-- **Главная** - Топ-250, Премьеры, Популярные фильмы/сериалы, динамические подборки «жанр + страна»
+- **Главная** - Топ-250, Премьеры, Популярные фильмы/сериалы, динамические подборки "жанр + страна"
 - **Поиск** - по названию + фильтры (страна, жанр, год, рейтинг, тип, сортировка)
 - **Детали** - постер, рейтинг, описание, актёры, съёмочная группа, галерея, похожие, сезоны и серии
 - **Коллекции** - Любимые, Хочу посмотреть, Просмотренные + пользовательские
@@ -62,26 +62,26 @@ Hilt для DI.
 
 ## 🚀 Запуск
 
-1. Клонируй:
+1. Клонировать:
    ```bash
    git clone https://github.com/USERNAME/CoolCinema.git
    cd CoolCinema
    ```
 
-2. Получи бесплатный API-ключ на [kinopoiskapiunofficial.tech](https://kinopoiskapiunofficial.tech/) (регистрация → Email → ключ придёт на почту).
+2. Получить бесплатный API-ключ на [kinopoiskapiunofficial.tech](https://kinopoiskapiunofficial.tech/) (регистрация -> Email -> ключ придет на почту).
 
-3. Создай `local.properties` в корне проекта (рядом с `settings.gradle.kts`). Если файла нет — создай:
+3. Создать `local.properties` в корне проекта (рядом с `settings.gradle.kts`). Если файла нет — создать:
    ```properties
    sdk.dir=/путь/к/Android/sdk
    KINOPOISK_API_KEY=твой_ключ
    ```
-   ⚠️ **Без `KINOPOISK_API_KEY` приложение соберётся, но запросы к API будут падать с 401.**
+   ⚠️ **Без `KINOPOISK_API_KEY` приложение соберется, но запросы к API будут падать с 401.**
 
-4. Собери и запусти:
+4. Собрать и запустить:
    ```bash
    ./gradlew assembleDebug
    ```
-   Или **Open in Android Studio → Run** (зелёная кнопка).
+   Или **Open in Android Studio → Run** (зеленая кнопка).
 
 **Требования:** JDK 21, Android Studio Koala+ (AGP 8.x), minSdk 28.
 
